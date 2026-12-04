@@ -17,8 +17,8 @@ importers:
         specifier: 0.4.6
         version: 0.4.6
       '@atproto/api':
-        specifier: 0.32.5
-        version: 0.32.5
+        specifier: 0.32.7
+        version: 0.32.7
       '@atproto/common':
         specifier: 0.8.12
         version: 0.8.12
@@ -65,8 +65,8 @@ packages:
     resolution: {integrity: sha512-1R1nYs/nHmBcYa4yzTjk5H/46MF5nZm342Ha9kKQTOMp/fr2Yn67qD1pTXUS7L2Mx8AEf3m7Z/TTxRfnERLc8w==}
     engines: {node: '>=22'}
 
-  '@atproto/api@0.32.5':
-    resolution: {integrity: sha512-XEiuq2sM6NZgWKP6Yt0/Ch4xXlG2HaW+Eo+yf2VUrVQMSxnGWJcTT3OnG0Yy08yL6/OU+69a/0xb1oQsluxIQQ==}
+  '@atproto/api@0.32.7':
+    resolution: {integrity: sha512-MC3pyN8MEGB3W7y65N9UFhGeoyOn7KlGLW5aiNI4eaQdrbwVmbpQhQQtmbx7X6uk/hGWvAUngloIdJM6aOG7cA==}
     engines: {node: '>=22'}
 
   '@atproto/common-web@0.5.18':
@@ -646,8 +646,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.13.0:
-    resolution: {integrity: sha512-mxbeyRlRhHUTWE1zf/FwDOXTKMhE1vMQRz/o2oOir/5fIWsB79TeZrByMkj019EdDuxPg03jprCjFLxLkmxTCQ==}
+  undici@8.13.1:
+    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
     engines: {node: '>=22.19.0'}
 
   unicode-segmenter@0.14.5:
@@ -665,7 +665,7 @@ snapshots:
       ipaddr.js: 2.5.0
       undici_v6: undici@6.29.1
       undici_v7: undici@7.30.2
-      undici_v8: undici@8.13.0
+      undici_v8: undici@8.13.1
 
   '@atproto-labs/fetch@0.4.3':
     dependencies:
@@ -673,7 +673,7 @@ snapshots:
 
   '@atproto-labs/pipe@0.2.5': {}
 
-  '@atproto/api@0.32.5':
+  '@atproto/api@0.32.7':
     dependencies:
       '@atproto/common-web': 0.5.20
       '@atproto/lexicon': 0.7.22
@@ -1181,7 +1181,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.13.0: {}
+  undici@8.13.1: {}
 
   unicode-segmenter@0.14.5: {}
 
