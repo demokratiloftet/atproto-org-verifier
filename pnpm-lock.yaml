@@ -26,8 +26,8 @@ importers:
         specifier: 0.5.27
         version: 0.5.27
       '@atproto/syntax':
-        specifier: 0.7.8
-        version: 0.7.8
+        specifier: 0.7.9
+        version: 0.7.9
       '@streamparser/json-node':
         specifier: 0.0.26
         version: 0.0.26
@@ -107,10 +107,6 @@ packages:
 
   '@atproto/lexicon@0.7.22':
     resolution: {integrity: sha512-rtQVHinp+JaxVrB15UJo2DFXpnXJ/WaFxryEFFbuefyfXdtIxmouESS47WfkT8DxfJdKBiHWLibCcQOw99adKQ==}
-    engines: {node: '>=22'}
-
-  '@atproto/syntax@0.7.8':
-    resolution: {integrity: sha512-ss/UFa0UAekTs/22YDP6oz+99QvlQ+pHEye53LzNCIg9dShp8EfTPj5IJJijR/UyjqHAJdAFuQWSbrcCbq+mwg==}
     engines: {node: '>=22'}
 
   '@atproto/syntax@0.7.9':
@@ -750,11 +746,6 @@ snapshots:
       '@atproto/syntax': 0.7.9
       multiformats: 13.4.2
       zod: 4.6.6
-
-  '@atproto/syntax@0.7.8':
-    dependencies:
-      iso-datestring-validator: 2.2.2
-      tslib: 2.9.1
 
   '@atproto/syntax@0.7.9':
     dependencies:
