@@ -30,7 +30,7 @@
   "dependencies": {
     "@atproto-labs/fetch-node": "0.4.6",
     "@atproto/api": "0.32.7",
-    "@atproto/common": "0.8.13",
+    "@atproto/common": "0.8.15",
     "@atproto/identity": "0.5.27",
     "@atproto/syntax": "0.7.9",
     "@streamparser/json-node": "0.0.26",
