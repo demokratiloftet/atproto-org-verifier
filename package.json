@@ -28,7 +28,7 @@
     "operator": "node dist/src/cli.js"
   },
   "dependencies": {
-    "@atproto-labs/fetch-node": "0.4.6",
+    "@atproto-labs/fetch-node": "0.5.0",
     "@atproto/api": "0.32.7",
     "@atproto/common": "0.8.13",
     "@atproto/identity": "0.5.27",
